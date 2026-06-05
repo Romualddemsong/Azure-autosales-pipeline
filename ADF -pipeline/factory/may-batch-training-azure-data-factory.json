@@ -1,0 +1,15 @@
+{
+	"name": "may-batch-training-azure-data-factory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a5398bde-fdd8-46c0-bef2-27641dbe40b4",
+		"tenantId": "84caa3db-c5ce-41b1-ba9c-37c6dc474e6d"
+	}
+}
